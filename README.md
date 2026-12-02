@@ -1,2 +1,1 @@
-# bampa-legal-pages
-BAMPA privacy policy and account deletion information
+﻿# BAMPA legal pages`n`nPublic privacy policy and account-deletion instructions for the BAMPA mobile app.
